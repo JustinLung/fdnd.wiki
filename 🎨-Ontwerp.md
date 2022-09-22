@@ -6,3 +6,8 @@ Na de analysefase, zijn wij verder gegaan naar de ontwerpfase. Hierbij hebben wi
 ### Boudewijn's schetsen
 
 ## Figma prototype
+### Justin's prototype
+### Daan's prototype
+### Boudewijn's prototype
+
+[Link](https://www.figma.com/file/zDUxFrlpnPMMVTMrEZMO0b/Untitled?node-id=0%3A1) naar prototype
