@@ -9,9 +9,9 @@ Na de analyseJustin zijn wij verder gegaan naar de ontwerpfase. Hierbij hebben w
 
 ## Figma prototype
 ### Justin's prototype
-![Protoype van Justin](https://github.com/JustinLung/fdnd/blob/main/docs/prototype-justin.jpg?raw=true)
+![Protoype van Justin](https://github.com/JustinLung/fdnd/blob/main/docs/prototype-justin.png?raw=true)
 ### Daan's prototype
 ### Boudewijn's prototype
-![Prototype van Justin](https://github.com/JustinLung/fdnd/blob/main/docs/prototype-justin.jpg?raw=true)
+![Prototype van Boudewijn](https://github.com/JustinLung/fdnd/blob/main/docs/prototype-boudewijn.png?raw=true)
 
 [Link](https://www.figma.com/file/zDUxFrlpnPMMVTMrEZMO0b/Untitled?node-id=0%3A1) naar prototype
