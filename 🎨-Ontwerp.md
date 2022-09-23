@@ -3,7 +3,9 @@ Na de analyseJustin zijn wij verder gegaan naar de ontwerpfase. Hierbij hebben w
 ## Pen & Papieren schetsen
 ### Justin's schetsen
 ![Schetsen van Justin](https://github.com/JustinLung/fdnd/blob/main/docs/schetsen-justin.jpg?raw=true)
+
 ### Daan's schetsen
+![Schetsen van Boudewijn](https://github.com/JustinLung/fdnd/blob/main/docs/schetsen-daan.jpg?raw=true)
 
 ### Boudewijn's schetsen
 ![Schetsen van Boudewijn](https://github.com/JustinLung/fdnd/blob/main/docs/schetsen-boudewijn.jpg?raw=true)
